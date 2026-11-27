@@ -1,0 +1,30 @@
+{
+  "jumlah_objek_total": 1691,
+  "jumlah_data_train": 1352,
+  "jumlah_data_test": 339,
+  "fitur_per_objek": 49,
+  "parameter_terbaik": {
+    "svc__C": 1,
+    "svc__gamma": "scale"
+  },
+  "best_cv_f1_macro": 0.8583260981127161,
+  "test_accuracy": 0.9085545722713865,
+  "test_precision_macro": 0.8661236882379906,
+  "test_recall_macro": 0.8807991665134524,
+  "test_f1_macro": 0.8701712465153326,
+  "class_order": [
+    "unripe",
+    "semi_ripe",
+    "fully_ripe"
+  ],
+  "class_counts_total": {
+    "unripe": 943,
+    "fully_ripe": 503,
+    "semi_ripe": 245
+  },
+  "class_counts_test": {
+    "unripe": 185,
+    "fully_ripe": 105,
+    "semi_ripe": 49
+  }
+}

@@ -1,0 +1,46 @@
+Objek berhasil diproses: 1691
+Objek dilewati: 43
+
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095323_jpg.rf.270a42048d15938c3e5b976bc86906e5.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095323_jpg.rf.270a42048d15938c3e5b976bc86906e5.txt, objek 2
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095351_jpg.rf.335dce0a025b0b2ad938aaa486240772.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095719_jpg.rf.5307e2dd221106b14e76864894afca80.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095834_jpg.rf.be90220d507406889d57778c9a852ac9.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095849_jpg.rf.ebb2f16f2fc89e62a03cb429a805ce36.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_095937_jpg.rf.ce4f764a91646a4d23fdeda046aa06c7.txt, objek 4
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_100601_jpg.rf.e53aad887bbde03ebb9affa27c13c414.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_103213_jpg.rf.4b6f259e370ed432c36e7a8048a695c2.txt, objek 2
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_103459_jpg.rf.184142fbfecd25daba8c19323a5d4e97.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_103511_jpg.rf.ec9c64f24f49c6890c647532502d53c8.txt, objek 3
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\20250831_113722_jpg.rf.be8cbaacd348cbb05c171e184bc77174.txt, objek 4
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_102743_jpg.rf.7b8b2756ffca5754886ab9cd17700506.txt, objek 2
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_102814_jpg.rf.77a97af869946b5419c371c34aec8ee6.txt, objek 3
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_102834_jpg.rf.3d9094094ff75cf9e7aa89678d41789e.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_103609_jpg.rf.eb839991c97fd72d167341455dfdfded.txt, objek 12
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_103623_jpg.rf.884376feaf367f51810eb858ae0a9c28.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_103623_jpg.rf.884376feaf367f51810eb858ae0a9c28.txt, objek 8
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250830_104037_jpg.rf.47d9da7e05d5fcbebbf72f363ef1d7c2.txt, objek 6
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_095423_jpg.rf.a907200e3fd4659537704b22d05d24a2.txt, objek 4
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_095436_jpg.rf.c49f62151cb9eb1612f287fadb16dacd.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_100053_jpg.rf.79d85cc5f9728ba19fa88fffcecd4d83.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_100402_jpg.rf.34b9174b9ee5dfe370136d4736d4d395.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_100453_jpg.rf.b73c375ce27555f5f406ed2b71dba5c5.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_100453_jpg.rf.b73c375ce27555f5f406ed2b71dba5c5.txt, objek 3
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_100910_jpg.rf.7050b0ae72e7c5c8375c1efed6c10650.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_101248_jpg.rf.1699b73362c86169b8f2c61d40bf2732.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_103353_jpg.rf.e54cbb350e41eea460f7f912fb4d4332.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_103449_jpg.rf.ea6a3e228bde320bf56cddfb8659ba43.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_103502_jpg.rf.4f21a1526dbdce8992006b69c9011727.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_103655_jpg.rf.187831f978a66e29942aa355050aa5e2.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_103805_jpg.rf.2c515f8ee6e383a83984660416995e04.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_113436_jpg.rf.a740c6fe2debd69dd4f558276c3cc583.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_113445_jpg.rf.e4e4cdd4b072abeabcdf2477e1edad1b.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_113608_jpg.rf.66de7f51811290cffc8d3cd8a92ad9f5.txt, objek 0
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\IMG_20250831_113821_jpg.rf.266acc3d40287ad707593f279b275be6.txt, objek 2
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_2966_JPG.rf.393364ec9cfea7de809796bedbadc636.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_2987_JPG.rf.29562b7308e2218d439179b880805ad9.txt, objek 4
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_3003_JPG.rf.08e96b10943b9dbec31457019e6daf49.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_3005_JPG.rf.0e35bdd19a2ff927546c9b2e077ddf4c.txt, objek 2
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_3029_JPG.rf.4eda899d670332aeb4a1e204d4098a9a.txt, objek 1
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_3034_JPG.rf.8d925e1e3ff4d6f12ffaae31b5ca3474.txt, objek 3
+Objek crop terlalu kecil/invalid: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\strawberry_dataset\labels\SAM_3034_JPG.rf.8d925e1e3ff4d6f12ffaae31b5ca3474.txt, objek 6

@@ -1,0 +1,22 @@
+INSPEKSI YOLO POLYGON / SEGMENTATION STROBERI
+================================================
+Gambar ditemukan : 566 file/folder termasuk subfolder
+Pasangan gambar-label : 566
+Gambar berhasil dibaca : 566
+Total objek polygon/bbox terbaca : 1734
+Jenis anotasi : {'polygon': 1734}
+
+DISTRIBUSI KELAS BERDASARKAN ID:
+ID 0: 520 objek -> Matang
+ID 1: 247 objek -> Setengah matang
+ID 2: 967 objek -> Belum matang
+
+Mapping yang dipakai berdasarkan preview crop yang dikirim:
+ID 0 = fully_ripe / Matang
+ID 1 = semi_ripe / Setengah matang
+ID 2 = unripe / Belum matang
+
+Catatan: pada file label yang diberikan, setiap baris memiliki banyak pasangan x,y sehingga dibaca sebagai polygon, bukan bbox YOLO 5 kolom.
+Preview ID 0: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\hasil_stroberi\preview_polygon\ID_0_fully_ripe.jpg
+Preview ID 2: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\hasil_stroberi\preview_polygon\ID_2_unripe.jpg
+Preview ID 1: D:\FASILKOM\Kuliah\Semester 5\Data Sciense\PCD_KELOMPOK13\hasil_stroberi\preview_polygon\ID_1_semi_ripe.jpg

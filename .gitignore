@@ -1,0 +1,18 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# File rahasia
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+
+# Windows temporary
+Thumbs.db
+Desktop.ini

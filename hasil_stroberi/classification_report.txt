@@ -1,0 +1,9 @@
+                 precision    recall  f1-score   support
+
+   Belum matang     0.9572    0.9676    0.9624       185
+Setengah matang     0.6949    0.8367    0.7593        49
+         Matang     0.9462    0.8381    0.8889       105
+
+       accuracy                         0.9086       339
+      macro avg     0.8661    0.8808    0.8702       339
+   weighted avg     0.9159    0.9086    0.9102       339
