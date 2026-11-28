@@ -17,6 +17,8 @@ Kelompok 13 &middot; M. Agil Asshofi &amp; Daffa Gastia Prabaswara
 ![Method](https://img.shields.io/badge/Method-HSV_%2B_SVM_(RBF)-B22222?style=flat-square)
 ![Features](https://img.shields.io/badge/Features-49_numerik-0A66C2?style=flat-square)
 ![Classes](https://img.shields.io/badge/Classes-3-2E8B57?style=flat-square)
+![Accuracy](https://img.shields.io/badge/Test_Accuracy-90.86%25-2E8B57?style=flat-square)
+![Macro F1](https://img.shields.io/badge/Macro_F1-0.8702-2E8B57?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Academic_Project-6B7280?style=flat-square)
 
 <br>
@@ -114,7 +116,7 @@ Sistem mengelompokkan stroberi ke dalam tiga kategori berdasarkan tingkat kemata
 </tbody>
 </table>
 
-> **Catatan:** Urutan label di atas adalah ilustrasi pemetaan kelas. Pastikan nilai label disesuaikan dengan class ID pada anotasi dataset dan implementasi kode.
+> **Catatan:** Pada implementasi, urutan kelas yang digunakan adalah `unripe`, `semi_ripe`, `fully_ripe`. Pada keluaran evaluasi, nama kelas ditampilkan dalam Bahasa Indonesia: Belum matang, Setengah matang, dan Matang.
 
 ---
 
@@ -131,6 +133,19 @@ Dataset yang digunakan adalah **Multi-Class Strawberry Ripeness Detection Datase
 | Penggunaan | Segmentasi objek dan klasifikasi kematangan |
 
 > Dataset **tidak disertakan** dalam repository agar ukuran repository tetap ringan. Unduh secara mandiri sebelum menjalankan eksperimen.
+
+### Distribusi Data Hasil Cropping
+
+Setelah objek dipotong berdasarkan polygon, diperoleh **1.691 objek stroberi** dengan pembagian data latih dan data uji sebagai berikut.
+
+| Kelas | Train | Test | Total |
+|:--|:--:|:--:|:--:|
+| 🟢 Belum matang (unripe) | 758 | 185 | 943 |
+| 🟡 Setengah matang (semi-ripe) | 196 | 49 | 245 |
+| 🔴 Matang (fully-ripe) | 398 | 105 | 503 |
+| **Total** | **1.352** | **339** | **1.691** |
+
+Distribusi kelas **tidak seimbang**: kelas Setengah matang hanya sekitar 14,5% dari seluruh data, sedangkan Belum matang sekitar 55,8%. Hal ini perlu diperhatikan saat menafsirkan hasil evaluasi.
 
 ### Format Anotasi YOLO Segmentation
 
@@ -193,7 +208,7 @@ Metodologi terdiri dari delapan tahap yang saling terhubung.
 | 7.4 | Konversi Ruang Warna | Mengubah citra dari BGR ke HSV. |
 | 7.5 | Ekstraksi Fitur HSV | Menghasilkan **49 fitur numerik** sebagai representasi masukan model. |
 | 7.6 | Standardisasi Fitur | Menyamakan skala fitur sebelum klasifikasi. |
-| 7.7 | Klasifikasi SVM | Melatih SVM kernel RBF untuk menentukan kategori kematangan. |
+| 7.7 | Klasifikasi SVM | Melatih SVM kernel RBF dalam pipeline bersama standardisasi. Hyperparameter dipilih dengan Grid Search (5-fold cross-validation, 16 kandidat, 80 proses fitting) berdasarkan F1-score macro. |
 | 7.8 | Evaluasi Model | Mengukur performa dengan Accuracy, Precision, Recall, F1-score, dan Confusion Matrix. |
 
 ---
@@ -342,6 +357,19 @@ python <script_evaluasi>.py
 
 > **Perhatian:** Nama script di atas adalah placeholder. Ganti dengan nama file aktual di repository.
 
+> **Periksa hasil mask.** Setelah tahap cropping selesai, buka folder `hasil_stroberi/preview_mask` dan pastikan mask menutupi objek stroberi dengan benar sebelum menerima hasil model. Objek yang dilewati selama cropping dicatat pada `hasil_stroberi/catatan_cropping.txt`.
+
+### Keluaran Program
+
+Seluruh keluaran disimpan pada folder `hasil_stroberi/`.
+
+| Keluaran | Keterangan |
+|:--|:--|
+| `fitur_hsv_49.csv` | Tabel 49 fitur HSV beserta label tiap objek |
+| `preview_mask/` | Pratinjau mask untuk pemeriksaan visual |
+| `catatan_cropping.txt` | Daftar objek yang dilewati saat cropping |
+| Model, metrik, dan visualisasi | Hasil pelatihan dan evaluasi model |
+
 Jika implementasi menggunakan Jupyter Notebook, jalankan setiap cell secara berurutan mulai dari pembacaan dataset sampai evaluasi model.
 
 ---
@@ -360,22 +388,42 @@ Jika implementasi menggunakan Jupyter Notebook, jalankan setiap cell secara beru
 
 ### 12.2 Hasil Eksperimen
 
-Hasil akan diisi setelah eksperimen selesai dijalankan.
+**Konfigurasi dan model terbaik**
 
-| Metrik | Hasil |
+| Item | Nilai |
+|:--|:--|
+| Jumlah objek total | 1.691 |
+| Data latih / data uji | 1.352 / 339 |
+| Jumlah fitur per objek | 49 |
+| Pencarian parameter | Grid Search, 5-fold CV, 16 kandidat (80 fitting) |
+| Parameter terbaik | `C = 1`, `gamma = scale` |
+| Skor CV terbaik (F1 macro) | 0,8583 |
+
+**Hasil pada data uji**
+
+| Metrik | Nilai |
 |:--|:--:|
-| Accuracy | - |
-| Precision (Macro / Weighted) | - |
-| Recall (Macro / Weighted) | - |
-| F1-score (Macro / Weighted) | - |
+| Accuracy | **0,9086** |
+| Precision (Macro) | 0,8661 |
+| Recall (Macro) | 0,8808 |
+| F1-score (Macro) | 0,8702 |
+| Precision / Recall / F1 (Weighted) | 0,9159 / 0,9086 / 0,9102 |
 
 **Hasil per kelas**
 
 | Kelas | Precision | Recall | F1-score | Support |
 |:--|:--:|:--:|:--:|:--:|
-| 🟢 Unripe | - | - | - | - |
-| 🟡 Semi-ripe | - | - | - | - |
-| 🔴 Fully-ripe | - | - | - | - |
+| 🟢 Belum matang | 0,9572 | 0,9676 | 0,9624 | 185 |
+| 🟡 Setengah matang | 0,6949 | 0,8367 | 0,7593 | 49 |
+| 🔴 Matang | 0,9462 | 0,8381 | 0,8889 | 105 |
+
+### Analisis Singkat
+
+- Model mencapai **akurasi 90,86%** dan F1-score macro **0,8702** pada 339 data uji.
+- Kelas **Belum matang** paling mudah dikenali (F1-score 0,9624), karena warna hijau-putihnya paling berbeda dari kelas lain.
+- Kelas **Setengah matang** paling lemah (F1-score 0,7593). Precision yang rendah (0,6949) menunjukkan banyak objek dari kelas lain yang diprediksi sebagai Setengah matang, sedangkan recall-nya cukup baik (0,8367). Hal ini wajar karena kelas ini berada di antara dua kelas lain dan jumlah datanya paling sedikit.
+- Kelas **Matang** memiliki precision tinggi (0,9462) namun recall lebih rendah (0,8381), artinya sebagian stroberi matang cenderung diprediksi sebagai kelas lain.
+- Skor CV (0,8583) dan skor uji (0,8702) berdekatan, yang mengindikasikan model tidak mengalami overfitting yang berarti.
 
 ### 12.3 Visualisasi Hasil
 
@@ -407,12 +455,13 @@ Pastikan gambar sudah tersedia di direktori `assets/` sebelum ditampilkan.
 - Fitur hanya berbasis warna, sehingga tidak menangkap tekstur, bentuk, atau ukuran buah.
 - Kondisi pencahayaan, bayangan, dan pantulan cahaya dapat memengaruhi nilai HSV.
 - Kelas **Semi-ripe** berpotensi tumpang tindih dengan kelas tetangganya karena kematangan bersifat bertahap.
+- Distribusi kelas tidak seimbang (Semi-ripe hanya 245 dari 1.691 objek), sehingga performa pada kelas minoritas lebih rendah.
 - Proses cropping bergantung pada anotasi polygon, sehingga belum dapat mendeteksi stroberi pada citra baru tanpa anotasi.
 
 ### Rencana Pengembangan
 
 - Menambahkan fitur tekstur (misalnya GLCM) atau fitur bentuk.
-- Melakukan tuning hyperparameter `C` dan `gamma` dengan Grid Search dan cross-validation.
+- Memperluas ruang pencarian hyperparameter `C` dan `gamma`, serta mencoba `class_weight='balanced'` untuk menangani ketidakseimbangan kelas.
 - Membandingkan dengan algoritma lain seperti KNN, Random Forest, atau CNN.
 - Menambahkan tahap deteksi otomatis agar sistem dapat memproses citra tanpa anotasi.
 - Membuat antarmuka sederhana untuk prediksi pada citra baru.
